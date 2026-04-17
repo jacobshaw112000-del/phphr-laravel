@@ -1,0 +1,4 @@
+php artisan serve			\\RUN LARAVEL SERVER
+php artisan attendance:sync		\\SYNC ATTENDANCE
+php artisan attendance:summary		\\SYNC ATTENDANCE_LOG TO ATTENDANCE_SUMMARY
+php artisan salary:generate		\\GENERATE SALARY
